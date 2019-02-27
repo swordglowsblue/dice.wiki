@@ -30,22 +30,20 @@ The result of a dice roll.
   - `subRolls` A list of other rolls made as part of this roll
 
 ## Properties
-
-### `val rolls: List<Int>`
-A list of individual die results.
+| Name | Type | Description
+| :--- | :--- | :---
+| `rolls` | `List<Int>` | A list of individual die results.
 
 ## Methods
 
 ### `fun toEvalResult(): EvalResult`
-- **Returns:** `EvalResult` An `EvalResult` containing this as its only subroll
+Create an `EvalResult` containing this as its only subroll.
 
 ### `fun decapitate(): RollResult`
-- **Returns:** `RollResult` This result with all its subrolls removed
+Create a copy of this result with all its subrolls removed.
 
 ### `fun withSubRolls(vararg subRolls: RollResult): RollResult`
-- **Parameters:**
-  - `subrolls` A list of subrolls to add
-- **Returns:** `RollResult` This result with the given subrolls added to its list
+Create a copy of this result with the given subrolls added to its list
 
 ## See Also
 - [`interface Dice`](./API-Docs:-Dice)
