@@ -21,3 +21,4 @@ The result of an expression.
 
 ### See Also
 - [`interface DiceExpr`](./API-Docs:-DiceExpr)
+- [`data class RollResult`](./API-Docs:-RollResult)
