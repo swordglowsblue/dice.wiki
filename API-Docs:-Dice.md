@@ -6,24 +6,14 @@ A set of dice.
 - [`DiceExpr`](./API-Docs:-DiceExpr)
 
 ## Properties
-
-### `val lhsExpr: DiceExpr`
-The expression on the left-hand side of this die.
-
-### `val rhsExpr: DiceExpr`
-The expression on the right-hand side of this die.
-
-### `val lhs: EvalResult`
-The result of evaluating the expression on the left-hand side of this die. Should be lazy.
-
-### `val rhs: EvalResult`
-The result of evaluating the expression on the right-hand side of this die. Should be lazy.
-
-### `val count: Int`
-The number of dice in this set. Should be lazy if it involves evaluating `lhs`.
-
-### `val sides: Int`
-The number of sides on this die. Should be lazy if it involves evaluating `rhs`.
+| Name | Type | Description
+| :--- | :--- | :---
+| `lhsExpr` | `DiceExpr` | The expression on the left-hand side of this die.
+| `rhsExpr` | `DiceExpr` | The expression on the right-hand side of this die.
+| `lhs` | `EvalResult` | The result of evaluating the expression on the left-hand side of this die.
+| `rhs` | `EvalResult` | The result of evaluating the expression on the right-hand side of this die.
+| `count` | `Int` | The number of dice in this set.
+| `sides` | `Int` | The number of sides on this die.
 
 ## Methods
 
