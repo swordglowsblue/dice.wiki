@@ -5,12 +5,7 @@ The main interface for parsing expressions.
 ## Methods
 
 ### `fun parse(from: String): DiceExpr`
-- **Parameters:**
-  - `from: String` The dice expression to parse
-- **Returns:** `DiceExpr` The parsed expression
-- **Throws:** `DiceParserException`
-
-Parses a string into a `DiceExpr`.
+Parse a string into a `DiceExpr`. Throws a `DiceParserException` on syntax errors.
 
 ## Inner Types
 | Name | Description | Extends/Implements
