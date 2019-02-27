@@ -26,12 +26,12 @@ Generate a `RollResult` by rolling this die.
 ## Inner Types
 | Name | Description | Extends/Implements
 | :--- | :--- | :---
-| [`class Dice.Impl`](./API-Docs:-Dice.Impl) | A set of dice | `Dice`
+| [`class Dice.Impl`](./API-Docs:-Dice.Impl) | A set of dice. For internal use only. | `Dice`
 
 ## Implementing Types
 | Name | Description | Extends/Implements
 | :--- | :--- | :---
-| [`class Dice.Impl`](./API-Docs:-Dice.Impl) | A set of dice | `Dice`
+| [`class Dice.Impl`](./API-Docs:-Dice.Impl) | A set of dice. For internal use only. | `Dice`
 | [`sealed class DiceFn`](./API-Docs:-DiceFn) | A dice modifier function | `Dice`
 
 ## See Also
