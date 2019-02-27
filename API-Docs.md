@@ -8,7 +8,6 @@
 | [`data class RollResult`](./API-Docs:-RollResult) | The result of a dice roll | `Result<Dice>`
 | [`interface DiceExpr`](./API-Docs:-DiceExpr) | An expression |
 | [`interface Dice`](./API-Docs:-Dice) | A set of dice | `DiceExpr`
-| [`class Dice.Impl`](./API-Docs:-Dice.Impl) | A set of dice | `Dice`
 | [`data class Const`](./API-Docs:-Const) | A constant value | `DiceExpr`
 | [`sealed class BinaryOp`](./API-Docs:-BinaryOp) | A binary operator like `+` or `*` | `DiceExpr`
 | [`class BinaryOp.Add`](./API-Docs:-BinaryOp.Add) | The `+` operator | `BinaryOp`
