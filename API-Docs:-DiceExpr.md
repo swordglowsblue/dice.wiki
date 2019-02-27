@@ -5,7 +5,7 @@ An expression.
 ## Methods
 
 ### `fun eval(): EvalResult`
-- **Returns:** `EvalResult` The result of evaluating this expression
+Evaluate this expression and return its result.
 
 ## Implementing Types
 | Name | Description | Extends/Implements
