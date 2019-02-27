@@ -23,6 +23,11 @@ Generate a list of random integers created by rolling this die.
 ### `fun rollResult(): RollResult`
 Generate a `RollResult` by rolling this die.
 
+## Inner Types
+| Name | Description | Extends/Implements
+| :--- | :--- | :---
+| [`class Dice.Impl`](./API-Docs:-Dice.Impl) | A set of dice | `Dice`
+
 ## Implementing Types
 | Name | Description | Extends/Implements
 | :--- | :--- | :---
