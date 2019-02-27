@@ -23,7 +23,7 @@ in expressions or results.
 | `{Dice} adv`         | Advantage (higher of two rolls)                       | Yes
 | `{Dice} dis`         | Disadvantage (lower of two rolls)                     | Yes
 
-#### Planned Syntax
+### Planned Syntax
 These syntax elements are planned for the future, but are not currently available. They may require different parsing functions
 or other similar solutions, depending on their complexity.
 
@@ -34,7 +34,7 @@ or other similar solutions, depending on their complexity.
 | `$` followed by a name | Variable reference   | Maybe    |
 | `{Expr}, {Expr}`       | Multiple expressions | No       | Multiple calls to `DiceParser.parse`
 
-#### Operator Precedence
+### Operator Precedence
 The following table outlines operator precedence from highest to lowest. 
 
 - Higher precedence binds more tightly (`1 + 2 * 3` is parsed as `1 + (2 * 3)`, not `(1 + 2) * 3`). 
