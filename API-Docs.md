@@ -3,6 +3,9 @@
 | Name | Description | Extends/Implements
 | :--- | :--- | :---
 | [`object DiceParser`](./API-Docs:-DiceParser) | The main interface for parsing expressions |
+| [`interface Result<T: DiceExpr>`](./API-Docs:-Result) | The result of an expression |
+| [`interface EvalResult`](./API-Docs:-EvalResult) | The result of an expression | `Result<DiceExpr>`
+| [`interface RollResult`](./API-Docs:-RollResult) | The result of a dice roll | `Result<Dice>`
 | [`interface DiceExpr`](./API-Docs:-DiceExpr) | An expression |
 | [`interface Dice`](./API-Docs:-Dice) | A set of dice | `DiceExpr`
 | [`class Dice.Impl`](./API-Docs:-Dice.Impl) | A set of dice | `Dice`
